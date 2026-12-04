@@ -128,6 +128,28 @@
         "name": "PhimAiHot"
     },
     {
+        "iconUrl": "https://phimbathux.net/images/phimbathu.png",
+        "fileHash": "sha256-4c53dbeeb6c19cadbb0c235b0c93b2c4bb23c8a2b857a63c33f1be74ada4513f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 18708,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "PhimBatHu",
+        "description": "Phim Vietsub HD, ho\u1ea1t h\u00ecnh - phimbathux.net",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimBatHu.cs3",
+        "name": "PhimBatHu"
+    },
+    {
         "iconUrl": "https://phimtuoitho.online/logo-transparent.png",
         "fileHash": "sha256-39304fac406aaea47e4538094169d3d3c16a3d9616fda3e040ad8e66700771f8",
         "apiVersion": 1,
