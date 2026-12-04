@@ -21,6 +21,28 @@
         "name": "HHPanda"
     },
     {
+        "iconUrl": "https://mephim4k.com/favicon.ico",
+        "fileHash": "sha256-ed696f4e17bdd0bbe44f983148d9ec08c47aa11f410a0d1b1109bc0f5ea337f0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 26872,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "MePhim4K",
+        "description": "Xem phim Vietsub, Thuy\u1ebft minh Full HD - mephim4k.com",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/MePhim4K.cs3",
+        "name": "MePhim4K"
+    },
+    {
         "iconUrl": "https://phimaihay.com/favicon.ico",
         "fileHash": "sha256-f3d9ba7e6f0aa7a07c0324be3c419af00148f92be6dce0c5d95bb38b39b38671",
         "apiVersion": 1,
@@ -61,5 +83,27 @@
         "description": "Phim AI, ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c, tu ti\u00ean Vietsub - phimaihot.com",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimAiHot.cs3",
         "name": "PhimAiHot"
+    },
+    {
+        "iconUrl": "https://subnhanh.com.co/favicon.ico",
+        "fileHash": "sha256-3e85254c9cbb7906650628fdf1e3385552ec528e1307c4c7b12b7d655987ba31",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 18504,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "SubNhanh",
+        "description": "Xem phim m\u1edbi Vietsub Full HD - subnhanh.com.co",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/SubNhanh.cs3",
+        "name": "SubNhanh"
     }
 ]
