@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
+        "fileHash": "sha256-9999b3d33c7eea1b6b9a3d59eedefffb7a665426126b1c8190f5d64feab86499",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 24288,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "CoiGiDay"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "CoiGiDay",
+        "description": "Phim ho\u1ea1t h\u00ecnh 3D t\u1eeb coigiday.xyz",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/CoiGiDay.cs3",
+        "name": "CoiGiDay"
+    },
+    {
         "iconUrl": "https://hhpanda.st/wp-content/uploads/2024/10/apple-touch-icon.png",
         "fileHash": "sha256-2dc18d5a43c723e681763f0abbe52d187123f915545f4464180822f9a381621e",
         "apiVersion": 1,
