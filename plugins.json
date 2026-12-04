@@ -23,10 +23,10 @@
     },
     {
         "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
-        "fileHash": "sha256-9999b3d33c7eea1b6b9a3d59eedefffb7a665426126b1c8190f5d64feab86499",
+        "fileHash": "sha256-61986f81c4cba12cbf44116a5c2bbaf7c6e86d9905289e763b94a4f469188be6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 24288,
+        "fileSize": 27412,
         "status": 3,
         "language": "vi",
         "authors": [
