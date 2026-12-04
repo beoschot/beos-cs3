@@ -1,11 +1,11 @@
 [
     {
         "iconUrl": "https://hhpanda.st/wp-content/uploads/2024/10/apple-touch-icon.png",
-        "fileHash": "sha256-4cafb6e647b27ac5beb5a6f95284e0ad93ecbebcdbe638568d07bb87b615a5c9",
+        "fileHash": "sha256-b801b6ccbc272b2097925dac2f90fd4b981f613c0a27d72ef711173fb7b09176",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 15594,
-        "status": 3,
+        "fileSize": 17149,
+        "status": 1,
         "language": "vi",
         "authors": [
             "phimcuheo"
@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://phimaihay.com/favicon.ico",
-        "fileHash": "sha256-7356396c9fd79020dbe1ceeb0cf50e65fc253fb35727349108b225b37c02a3bf",
+        "fileHash": "sha256-49eb897e23fe09d9eae8df8e18ac8db9d9c07b47e6b59d4cd984574e97681b77",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 14396,
+        "fileSize": 15330,
         "status": 1,
         "language": "vi",
         "authors": [
