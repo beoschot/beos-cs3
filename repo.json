@@ -1,0 +1,8 @@
+{
+  "name": "phimcuheo",
+  "description": "Vietnamese providers: Phim AI Hay and HH Panda",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/plugins.json"
+  ]
+}
