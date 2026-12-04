@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://aniwaves.tv/favicon.ico",
-        "fileHash": "sha256-25db42934a5e47fe7b46e5ee84ba0aa65bda2d789184076534202f5260dbe85e",
+        "fileHash": "sha256-4cd5dcec5bec4f6508cf057bed1704b2d6b1425e464ffcdcb183d8e059adcf23",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 23040,
+        "fileSize": 23674,
         "status": 3,
         "language": "en",
         "authors": [
