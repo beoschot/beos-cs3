@@ -86,6 +86,27 @@
         "name": "MePhim4K"
     },
     {
+        "iconUrl": "https://mycineai.com/favicon.ico",
+        "fileHash": "sha256-941884ed69313e3b5a103d6b82d8def882e82edccf97af52a814111963b0e1a6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 18600,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "MyCineAI",
+        "description": "Phim ho\u1ea1t h\u00ecnh 3D & AI - mycineai.com",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/MyCineAI.cs3",
+        "name": "MyCineAI"
+    },
+    {
         "iconUrl": "https://phimaihay.com/favicon.ico",
         "fileHash": "sha256-f3d9ba7e6f0aa7a07c0324be3c419af00148f92be6dce0c5d95bb38b39b38671",
         "apiVersion": 1,
@@ -193,5 +214,26 @@
         "description": "Xem phim m\u1edbi Vietsub Full HD - subnhanh.com.co",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/SubNhanh.cs3",
         "name": "SubNhanh"
+    },
+    {
+        "iconUrl": "https://tutienhoi.com/site-images/2026/11/tutienhoi-icon.png",
+        "fileHash": "sha256-b1058a95b8549c6cd727abf3166aea1db7749400809463a5808572bf7cf12924",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 13716,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "TuTienHoi",
+        "description": "Phim tu ti\u00ean Vietsub, thuy\u1ebft minh - tutienhoi.com",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TuTienHoi.cs3",
+        "name": "TuTienHoi"
     }
 ]
