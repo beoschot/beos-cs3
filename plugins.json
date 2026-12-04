@@ -40,5 +40,26 @@
         "description": "Phim AI gi\u1ea3i tr\u00ed t\u1eeb phimaihay.com",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimAiHay.cs3",
         "name": "PhimAiHay"
+    },
+    {
+        "iconUrl": "https://phimaihot.com/favicon.ico",
+        "fileHash": "sha256-40b9998619ccb3f29bfb6c3e6e33ab9063db5ed002700374bb8e254dc7eaea77",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 16705,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "PhimAiHot",
+        "description": "Phim AI, ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c, tu ti\u00ean Vietsub - phimaihot.com",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimAiHot.cs3",
+        "name": "PhimAiHot"
     }
 ]
