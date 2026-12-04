@@ -1,5 +1,27 @@
 [
     {
+        "iconUrl": "https://aniwaves.tv/favicon.ico",
+        "fileHash": "sha256-25db42934a5e47fe7b46e5ee84ba0aa65bda2d789184076534202f5260dbe85e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 23040,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AniWaves",
+        "description": "Anime Sub/Dub - aniwaves.tv",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/AniWaves.cs3",
+        "name": "AniWaves"
+    },
+    {
         "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
         "fileHash": "sha256-9999b3d33c7eea1b6b9a3d59eedefffb7a665426126b1c8190f5d64feab86499",
         "apiVersion": 1,
@@ -104,6 +126,29 @@
         "description": "Phim AI, ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c, tu ti\u00ean Vietsub - phimaihot.com",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimAiHot.cs3",
         "name": "PhimAiHot"
+    },
+    {
+        "iconUrl": "https://phimtuoitho.online/logo-transparent.png",
+        "fileHash": "sha256-39304fac406aaea47e4538094169d3d3c16a3d9616fda3e040ad8e66700771f8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 24458,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "Cartoon",
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "PhimTuoiTho",
+        "description": "Phim ho\u1ea1t h\u00ecnh Vietsub, L\u1ed3ng ti\u1ebfng - phimtuoitho.online",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/PhimTuoiTho.cs3",
+        "name": "PhimTuoiTho"
     },
     {
         "iconUrl": "https://subnhanh.com.co/favicon.ico",
