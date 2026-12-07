@@ -215,6 +215,27 @@
         "name": "PhimTuoiTho"
     },
     {
+        "iconUrl": "https://3dsieunet.com/favicon.svg",
+        "fileHash": "sha256-a892afe364162267a4b6b9d4703506b23d7e93764df3fe6816cbe8f488d93f71",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 21156,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "SieuNet3D",
+        "description": "Phim AI 3D t\u1eeb 3dsieunet.com (ch\u1ec9 t\u1eadp mi\u1ec5n ph\u00ed)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/SieuNet3D.cs3",
+        "name": "SieuNet3D"
+    },
+    {
         "iconUrl": "https://subnhanh.com.co/favicon.ico",
         "fileHash": "sha256-b071ef448f85db4f4ea5cb094234d4ca3bcdca15a7b746cd50ddbee157fc58e6",
         "apiVersion": 1,
