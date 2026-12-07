@@ -1,7 +1,7 @@
 [
     {
         "iconUrl": "https://aniwaves.tv/favicon.ico",
-        "fileHash": "sha256-4cd5dcec5bec4f6508cf057bed1704b2d6b1425e464ffcdcb183d8e059adcf23",
+        "fileHash": "sha256-fcae63027465eef3616048a7fcb58242a2ed9e4ff29c526e2fa681b0ca60144f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
         "fileSize": 23674,
@@ -15,7 +15,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "AniWaves",
         "description": "Anime Sub/Dub - aniwaves.tv",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/AniWaves.cs3",
@@ -23,7 +23,7 @@
     },
     {
         "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
-        "fileHash": "sha256-61986f81c4cba12cbf44116a5c2bbaf7c6e86d9905289e763b94a4f469188be6",
+        "fileHash": "sha256-efdfa8caf0ceff44cea9de40345a94c655652b199bd6f1a80dc6dc6d305065b8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
         "fileSize": 27412,
@@ -36,7 +36,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "CoiGiDay",
         "description": "Phim ho\u1ea1t h\u00ecnh 3D t\u1eeb coigiday.xyz",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/CoiGiDay.cs3",
