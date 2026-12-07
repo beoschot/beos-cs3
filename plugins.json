@@ -64,6 +64,27 @@
         "name": "HHPanda"
     },
     {
+        "iconUrl": "https://res.cloudinary.com/drisoxxna/image/upload/v1796223210/7d7e6868-bb9a-4cb1-bcc9-8ee7e5d97088_a2awb2.png",
+        "fileHash": "sha256-ee6f0a705f90221ae2e38373d6def9edfb69261b33861e01e0a59bb8a83a718e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 20702,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "LeConMat",
+        "description": "Phim ho\u1ea1t h\u00ecnh tu ti\u00ean t\u1eeb leconmat.xyz (ch\u1ec9 t\u1eadp mi\u1ec5n ph\u00ed)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/LeConMat.cs3",
+        "name": "LeConMat"
+    },
+    {
         "iconUrl": "https://mephim4k.com/favicon.ico",
         "fileHash": "sha256-ed696f4e17bdd0bbe44f983148d9ec08c47aa11f410a0d1b1109bc0f5ea337f0",
         "apiVersion": 1,
