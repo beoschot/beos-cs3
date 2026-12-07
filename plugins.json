@@ -43,6 +43,27 @@
         "name": "CoiGiDay"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hhkungfu.org&sz=128",
+        "fileHash": "sha256-b6791657194d72605fcb80945aba9a1e8a448e9d9ae855b1c248172af8e7a68c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 27548,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "HHKungfu",
+        "description": "Ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c t\u1eeb HHKungfu (ch\u1ecdn t\u00ean mi\u1ec1n trong c\u00e0i \u0111\u1eb7t)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/HHKungfu.cs3",
+        "name": "HHKungfu"
+    },
+    {
         "iconUrl": "https://hhpanda.st/wp-content/uploads/2024/10/apple-touch-icon.png",
         "fileHash": "sha256-2dc18d5a43c723e681763f0abbe52d187123f915545f4464180822f9a381621e",
         "apiVersion": 1,
@@ -277,5 +298,26 @@
         "description": "Phim tu ti\u00ean Vietsub, thuy\u1ebft minh - tutienhoi.com",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TuTienHoi.cs3",
         "name": "TuTienHoi"
+    },
+    {
+        "iconUrl": "https://tutien.com.vn/assets/images/logo_180.png",
+        "fileHash": "sha256-0341077210801f4d6d8461e9c900ba7dd4a02371e105d8b50ab77a47bd5338e7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 13533,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "TuTienTV",
+        "description": "Ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c ti\u00ean hi\u1ec7p t\u1eeb tutien.com.vn",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TuTienTV.cs3",
+        "name": "TuTienTV"
     }
 ]
