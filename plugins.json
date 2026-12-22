@@ -322,11 +322,11 @@
     },
     {
         "iconUrl": "https://tutienhoi.com/site-images/2026/11/tutienhoi-icon.png",
-        "fileHash": "sha256-b1058a95b8549c6cd727abf3166aea1db7749400809463a5808572bf7cf12924",
+        "fileHash": "sha256-7ef15d2b6222ac2f86d389c85e66b0fb038b25cbce12df700ae0005a6c568379",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 13716,
-        "status": 3,
+        "fileSize": 13717,
+        "status": 0,
         "language": "vi",
         "authors": [
             "phimcuheo"
@@ -335,7 +335,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "TuTienHoi",
         "description": "Phim tu ti\u00ean Vietsub, thuy\u1ebft minh - tutienhoi.com",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TuTienHoi.cs3",
