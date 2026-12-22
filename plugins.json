@@ -43,6 +43,27 @@
         "name": "CoiGiDay"
     },
     {
+        "iconUrl": "https://dhmedia.top/favicon.png",
+        "fileHash": "sha256-eaf089191603082039206827ff3f5444a2dd98839c8037438f39abadbf6b646a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 21046,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "DHMedia",
+        "description": "Phim ho\u1ea1t h\u00ecnh, review phim t\u1eeb dhmedia.top (YouTube v\u00e0 Facebook)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/DHMedia.cs3",
+        "name": "DHMedia"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hhkungfu.org&sz=128",
         "fileHash": "sha256-b6791657194d72605fcb80945aba9a1e8a448e9d9ae855b1c248172af8e7a68c",
         "apiVersion": 1,
