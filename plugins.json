@@ -279,6 +279,27 @@
         "name": "SubNhanh"
     },
     {
+        "iconUrl": "https://tieusoi.top/icon-192.png",
+        "fileHash": "sha256-5935950246f55b1058efba85d3ab14ab64ec9b39122ab30c5bcf2188c83cf551",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 20880,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "TieuSoi",
+        "description": "Phim ho\u1ea1t h\u00ecnh tu ti\u00ean (truy\u1ec7n nam) t\u1eeb tieusoi.top",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TieuSoi.cs3",
+        "name": "TieuSoi"
+    },
+    {
         "iconUrl": "https://tutienhoi.com/site-images/2026/11/tutienhoi-icon.png",
         "fileHash": "sha256-b1058a95b8549c6cd727abf3166aea1db7749400809463a5808572bf7cf12924",
         "apiVersion": 1,
