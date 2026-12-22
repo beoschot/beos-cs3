@@ -170,6 +170,27 @@
         "name": "MyCineAI"
     },
     {
+        "iconUrl": "https://nauphim.ap.vn/icon.png",
+        "fileHash": "sha256-fbfdad4f4701a6900580a9be07a46f2d8922419b1ab9b81a37d51ca45ed71606",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 22164,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "NauPhim",
+        "description": "Phim ho\u1ea1t h\u00ecnh c\u1ed5 trang, review phim t\u1eeb nauphim.ap.vn (YouTube v\u00e0 Facebook)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/NauPhim.cs3",
+        "name": "NauPhim"
+    },
+    {
         "iconUrl": "https://phimaihay.com/favicon.ico",
         "fileHash": "sha256-f3d9ba7e6f0aa7a07c0324be3c419af00148f92be6dce0c5d95bb38b39b38671",
         "apiVersion": 1,
