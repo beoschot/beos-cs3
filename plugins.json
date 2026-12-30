@@ -22,32 +22,11 @@
         "name": "AniWaves"
     },
     {
-        "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
-        "fileHash": "sha256-093da6fa84b598a4d87e3d63c9f3396cd0c41b8661d58a3f194159d7153c2134",
+        "iconUrl": "https://chinh3dvietsub.xyz/icon-192.png",
+        "fileHash": "sha256-7bd0379c5cec9ac23ee383cf2ced5e3b2ae237d70ee5c5502da9d4756f68705e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 28148,
-        "status": 3,
-        "language": "vi",
-        "authors": [
-            "CoiGiDay"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Anime"
-        ],
-        "version": 5,
-        "internalName": "CoiGiDay",
-        "description": "Phim ho\u1ea1t h\u00ecnh 3D t\u1eeb coigiday.xyz",
-        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/CoiGiDay.cs3",
-        "name": "CoiGiDay"
-    },
-    {
-        "iconUrl": "https://dhmedia.top/favicon.png",
-        "fileHash": "sha256-eaf089191603082039206827ff3f5444a2dd98839c8037438f39abadbf6b646a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 21046,
+        "fileSize": 15320,
         "status": 3,
         "language": "vi",
         "authors": [
@@ -58,6 +37,69 @@
             "Anime"
         ],
         "version": 1,
+        "internalName": "Chinh3D",
+        "description": "Ho\u1ea1t h\u00ecnh 3D Vietsub t\u1eeb chinh3dvietsub.xyz (ch\u1ec9 ph\u1ea7n mi\u1ec5n ph\u00ed)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/Chinh3D.cs3",
+        "name": "Chinh3D"
+    },
+    {
+        "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
+        "fileHash": "sha256-a7b03ee994d372b60283a6c377101b598cec32a2ac2cff7b3bb6415a811518ab",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 29134,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "CoiGiDay"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 6,
+        "internalName": "CoiGiDay",
+        "description": "Phim ho\u1ea1t h\u00ecnh 3D t\u1eeb coigiday.xyz",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/CoiGiDay.cs3",
+        "name": "CoiGiDay"
+    },
+    {
+        "iconUrl": "https://daoanhtong.com/pwa-192x192.png",
+        "fileHash": "sha256-dcd449f7e8ada959e54784ed06f06e2d5fae1665d9b2b2ed32cc952a8f6a7c03",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 25175,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 2,
+        "internalName": "DaoAnhTong",
+        "description": "Ho\u1ea1t h\u00ecnh 3D tu ti\u00ean t\u1eeb daoanhtong.com (YouTube v\u00e0 Facebook)",
+        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/DaoAnhTong.cs3",
+        "name": "DaoAnhTong"
+    },
+    {
+        "iconUrl": "https://dhmedia.top/favicon.png",
+        "fileHash": "sha256-52169a953728e3f4611b88b45dbd90edb424cf0859031788800a2cd21d0ac6c5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
+        "fileSize": 22058,
+        "status": 3,
+        "language": "vi",
+        "authors": [
+            "phimcuheo"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 2,
         "internalName": "DHMedia",
         "description": "Phim ho\u1ea1t h\u00ecnh, review phim t\u1eeb dhmedia.top (YouTube v\u00e0 Facebook)",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/DHMedia.cs3",
@@ -171,10 +213,10 @@
     },
     {
         "iconUrl": "https://nauphim.ap.vn/icon.png",
-        "fileHash": "sha256-fbfdad4f4701a6900580a9be07a46f2d8922419b1ab9b81a37d51ca45ed71606",
+        "fileHash": "sha256-0ba18e41f7b5645bf9061eeadf65e617985ffbee55a3afe02a17bbf65389376b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 22164,
+        "fileSize": 23219,
         "status": 3,
         "language": "vi",
         "authors": [
@@ -184,7 +226,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "NauPhim",
         "description": "Phim ho\u1ea1t h\u00ecnh c\u1ed5 trang, review phim t\u1eeb nauphim.ap.vn (YouTube v\u00e0 Facebook)",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/NauPhim.cs3",
@@ -340,27 +382,6 @@
         "description": "Phim ho\u1ea1t h\u00ecnh tu ti\u00ean (truy\u1ec7n nam) t\u1eeb tieusoi.top",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TieuSoi.cs3",
         "name": "TieuSoi"
-    },
-    {
-        "iconUrl": "https://tutienhoi.com/site-images/2026/11/tutienhoi-icon.png",
-        "fileHash": "sha256-91b25e0783000e6ec65b8061ffa58e9e279beaf998078233acd6eefcd1180e04",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 13717,
-        "status": 3,
-        "language": "vi",
-        "authors": [
-            "phimcuheo"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 3,
-        "internalName": "TuTienHoi",
-        "description": "Phim tu ti\u00ean Vietsub, thuy\u1ebft minh - tutienhoi.com",
-        "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/TuTienHoi.cs3",
-        "name": "TuTienHoi"
     },
     {
         "iconUrl": "https://tutien.com.vn/assets/images/logo_180.png",
