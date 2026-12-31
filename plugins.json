@@ -65,10 +65,10 @@
     },
     {
         "iconUrl": "https://daoanhtong.com/pwa-192x192.png",
-        "fileHash": "sha256-dcd449f7e8ada959e54784ed06f06e2d5fae1665d9b2b2ed32cc952a8f6a7c03",
+        "fileHash": "sha256-d913d18fca05613532cb61cc2203359f88525485a51035e3e6bec6db963155c6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 25175,
+        "fileSize": 27341,
         "status": 3,
         "language": "vi",
         "authors": [
@@ -78,7 +78,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "DaoAnhTong",
         "description": "Ho\u1ea1t h\u00ecnh 3D tu ti\u00ean t\u1eeb daoanhtong.com (YouTube v\u00e0 Facebook)",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/DaoAnhTong.cs3",
