@@ -44,10 +44,10 @@
     },
     {
         "iconUrl": "https://www.coigiday.xyz/logo-sm.webp",
-        "fileHash": "sha256-a7b03ee994d372b60283a6c377101b598cec32a2ac2cff7b3bb6415a811518ab",
+        "fileHash": "sha256-11b4a1a8ebc01f9262c028256e7ab5f0a5cf000c664e1b47c406d54bf61f355a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 29134,
+        "fileSize": 29324,
         "status": 3,
         "language": "vi",
         "authors": [
@@ -57,7 +57,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 6,
+        "version": 7,
         "internalName": "CoiGiDay",
         "description": "Phim ho\u1ea1t h\u00ecnh 3D t\u1eeb coigiday.xyz",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/CoiGiDay.cs3",
