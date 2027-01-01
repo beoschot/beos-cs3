@@ -213,10 +213,10 @@
     },
     {
         "iconUrl": "https://nauphim.ap.vn/icon.png",
-        "fileHash": "sha256-5d8923c5721d62a7a62fe1be126a8685772a379f39c4f03ce7027391a83eaa66",
+        "fileHash": "sha256-e09557c09249d1e9e52570f4bc69d64ce73a062c5383084b28808ed9c0dd3b1e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/beoschot/beos-cs3",
-        "fileSize": 23945,
+        "fileSize": 23946,
         "status": 3,
         "language": "vi",
         "authors": [
@@ -226,7 +226,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "NauPhim",
         "description": "Phim ho\u1ea1t h\u00ecnh c\u1ed5 trang, review phim t\u1eeb nauphim.ap.vn (YouTube v\u00e0 Facebook)",
         "url": "https://raw.githubusercontent.com/beoschot/beos-cs3/builds/NauPhim.cs3",
